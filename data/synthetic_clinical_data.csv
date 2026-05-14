@@ -1,0 +1,6 @@
+patient_id,age,sex,updrs_score,tremor_score,bradykinesia_score,rigidity_score,speech_impairment,mri_feature_1,mri_feature_2,clinical_notes,label
+P001,62,M,32,3,2,2,1,0.74,0.28,"Mild resting tremor with reduced arm swing",1
+P002,55,F,8,0,1,0,0,0.31,0.67,"No clear motor symptoms reported",0
+P003,69,M,41,4,3,3,2,0.81,0.22,"Progressive bradykinesia and rigidity",1
+P004,48,F,12,1,1,0,0,0.39,0.58,"Intermittent hand stiffness",0
+P005,73,M,36,3,3,2,1,0.77,0.25,"Resting tremor and gait slowing",1
